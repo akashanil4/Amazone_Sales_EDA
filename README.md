@@ -47,7 +47,7 @@ Analyse Amazon India product listings to answer real business questions:
 amazon-eda/
 │
 ├── Amazon_sales_data.ipynb   # Main analysis notebook
-├── amazon.csv                # Dataset (not included in repo)
+├── amazon.csv                # Dataset 
 └── README.md
 ```
 
